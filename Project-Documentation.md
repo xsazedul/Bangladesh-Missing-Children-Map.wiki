@@ -31,8 +31,8 @@ A map-first platform designed to support missing children reporting, location di
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bangladesh-missing-children-map.git
-cd bangladesh-missing-children-map
+git clone https://github.com/xsazedul/Bangladesh-Missing-Children-Map.git
+cd Bangladesh-Missing-Children-Map
 ```
 
 Run the automated setup:
